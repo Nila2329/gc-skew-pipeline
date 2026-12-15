@@ -1,0 +1,21 @@
+{
+  "accession": "NC_000913.3",
+  "organism": "Escherichia coli str. K-12 substr. MG1655",
+  "length_bp": 4641652,
+  "genome_gc": 0.5079070985933456,
+  "n_cds_total": 4318,
+  "n_cds_used": 3779,
+  "mean_gc1": 0.5905689622551652,
+  "mean_gc2": 0.4053885911147615,
+  "mean_gc3": 0.5542376785177577,
+  "window_bp": 10000,
+  "predicted_ori": 3925000,
+  "predicted_ter": 1545000,
+  "ori_ter_separation_frac": 0.4872515216565137,
+  "dnaA_start": 3883729,
+  "ori_to_dnaA_bp": 41271,
+  "ori_to_dnaA_frac": 0.008891446407442867,
+  "warnings": [
+    "521 CDS skipped (short, partial or frame errors)"
+  ]
+}

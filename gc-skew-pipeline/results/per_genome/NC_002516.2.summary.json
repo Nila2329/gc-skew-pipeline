@@ -1,0 +1,21 @@
+{
+  "accession": "NC_002516.2",
+  "organism": "Pseudomonas aeruginosa PAO1",
+  "length_bp": 6264404,
+  "genome_gc": 0.6655573299550923,
+  "n_cds_total": 5572,
+  "n_cds_used": 5244,
+  "mean_gc1": 0.6889374937330355,
+  "mean_gc2": 0.44961967540418607,
+  "mean_gc3": 0.8748109094878666,
+  "window_bp": 10000,
+  "predicted_ori": 6245000,
+  "predicted_ter": 2425000,
+  "ori_ter_separation_frac": 0.3902053571257537,
+  "dnaA_start": 482,
+  "ori_to_dnaA_bp": 19886,
+  "ori_to_dnaA_frac": 0.0031744440492662987,
+  "warnings": [
+    "328 CDS skipped (short, partial or frame errors)"
+  ]
+}

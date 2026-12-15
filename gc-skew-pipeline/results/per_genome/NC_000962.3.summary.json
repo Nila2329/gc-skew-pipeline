@@ -1,0 +1,22 @@
+{
+  "accession": "NC_000962.3",
+  "organism": "Mycobacterium tuberculosis H37Rv",
+  "length_bp": 4411532,
+  "genome_gc": 0.6561466628826449,
+  "n_cds_total": 3906,
+  "n_cds_used": 3612,
+  "mean_gc1": 0.6811411509981257,
+  "mean_gc2": 0.49830648111272147,
+  "mean_gc3": 0.7928764359827846,
+  "window_bp": 10000,
+  "predicted_ori": 4410766,
+  "predicted_ter": 2035000,
+  "ori_ter_separation_frac": 0.4614646340545643,
+  "dnaA_start": 0,
+  "ori_to_dnaA_bp": 766,
+  "ori_to_dnaA_frac": 0.00017363582537766926,
+  "warnings": [
+    "topology is 'linear'; origin prediction assumes a circular chromosome",
+    "294 CDS skipped (short, partial or frame errors)"
+  ]
+}

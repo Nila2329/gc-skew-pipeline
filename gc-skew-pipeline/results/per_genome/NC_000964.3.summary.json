@@ -1,0 +1,21 @@
+{
+  "accession": "NC_000964.3",
+  "organism": "Bacillus subtilis subsp. subtilis str. 168",
+  "length_bp": 4215606,
+  "genome_gc": 0.43514408130171556,
+  "n_cds_total": 4237,
+  "n_cds_used": 3613,
+  "mean_gc1": 0.5213921112755499,
+  "mean_gc2": 0.3543657353164081,
+  "mean_gc3": 0.441435742822118,
+  "window_bp": 10000,
+  "predicted_ori": 4212803,
+  "predicted_ter": 1945000,
+  "ori_ter_separation_frac": 0.4620457889091153,
+  "dnaA_start": 409,
+  "ori_to_dnaA_bp": 3212,
+  "ori_to_dnaA_frac": 0.0007619307876495099,
+  "warnings": [
+    "624 CDS skipped (short, partial or frame errors)"
+  ]
+}

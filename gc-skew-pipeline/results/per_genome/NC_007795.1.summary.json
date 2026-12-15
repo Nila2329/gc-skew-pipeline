@@ -1,0 +1,22 @@
+{
+  "accession": "NC_007795.1",
+  "organism": "Staphylococcus aureus subsp. aureus NCTC 8325",
+  "length_bp": 2821361,
+  "genome_gc": 0.3286826211472481,
+  "n_cds_total": 2767,
+  "n_cds_used": 2279,
+  "mean_gc1": 0.4543813105049724,
+  "mean_gc2": 0.31899132511167577,
+  "mean_gc3": 0.22745191812243387,
+  "window_bp": 10000,
+  "predicted_ori": 2820680,
+  "predicted_ter": 1315000,
+  "ori_ter_separation_frac": 0.46632848472776084,
+  "dnaA_start": 516,
+  "ori_to_dnaA_bp": 1197,
+  "ori_to_dnaA_frac": 0.00042426332539508417,
+  "warnings": [
+    "1 ambiguous bases ignored",
+    "488 CDS skipped (short, partial or frame errors)"
+  ]
+}

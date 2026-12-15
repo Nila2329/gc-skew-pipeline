@@ -1,0 +1,8 @@
+# NCBI RefSeq accessions of complete bacterial chromosomes, chosen to span
+# genome GC content from ~33% to ~67%. One accession per line.
+NC_007795.1   # Staphylococcus aureus NCTC 8325          (~33% GC)
+NC_000915.1   # Helicobacter pylori 26695                (~39% GC)
+NC_000964.3   # Bacillus subtilis 168                    (~44% GC)
+NC_000913.3   # Escherichia coli K-12 MG1655             (~51% GC)
+NC_000962.3   # Mycobacterium tuberculosis H37Rv         (~66% GC)
+NC_002516.2   # Pseudomonas aeruginosa PAO1              (~67% GC)

@@ -1,0 +1,22 @@
+{
+  "accession": "NC_000915.1",
+  "organism": "Helicobacter pylori 26695",
+  "length_bp": 1667867,
+  "genome_gc": 0.3887416245709232,
+  "n_cds_total": 1558,
+  "n_cds_used": 1312,
+  "mean_gc1": 0.4475180331685488,
+  "mean_gc2": 0.32179259828954376,
+  "mean_gc3": 0.4203443307423283,
+  "window_bp": 10000,
+  "predicted_ori": 1663933,
+  "predicted_ter": 805000,
+  "ori_ter_separation_frac": 0.4850110950093742,
+  "dnaA_start": 1608997,
+  "ori_to_dnaA_bp": 54936,
+  "ori_to_dnaA_frac": 0.032937878140163454,
+  "warnings": [
+    "42 ambiguous bases ignored",
+    "138 CDS skipped (short, partial or frame errors)"
+  ]
+}

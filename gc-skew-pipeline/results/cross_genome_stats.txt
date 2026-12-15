@@ -1,0 +1,6 @@
+Cross-genome regressions (n = 6 genomes)
+
+mean_gc3   ~ genome_gc: slope = 1.724, r = 0.989, R^2 = 0.978, p = 1.89e-04
+mean_gc12  ~ genome_gc: slope = 0.628, r = 0.983, R^2 = 0.966, p = 4.51e-04
+
+Median ori-to-dnaA distance: 0.20% of genome length
