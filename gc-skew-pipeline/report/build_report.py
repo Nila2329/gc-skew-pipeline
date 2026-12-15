@@ -292,8 +292,8 @@ def main() -> int:
     p = argparse.ArgumentParser(description="Build the coursework report PDF.")
     p.add_argument("-r", "--results", type=Path, help="results directory (omit for a draft)")
     p.add_argument("-o", "--out", type=Path, default=Path("report.pdf"))
-    p.add_argument("--author", default="Mythili Pavazhavannan")
-    p.add_argument("--student-id", default="24081194")
+    p.add_argument("--author", default="Newjila Jayapandi")
+    p.add_argument("--student-id", default="25111524")
     a = p.parse_args()
     if a.results and not (a.results / "summary.tsv").is_file():
         print(f"error: {a.results}/summary.tsv not found - run run_pipeline.sh first",
